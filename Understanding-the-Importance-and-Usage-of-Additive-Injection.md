@@ -22,7 +22,7 @@ Well, these systems are more complicated and offer better control, making it a p
 
 Moreover, the injection system is very crucial to ensure the aircraft and the passengers are safe by delivering the perfect amount of fuel to the engine.
 
-_**Fuel Injection System**_
+**Fuel Injection System**
 
 A fuel injection system offers various benefits, including better fuel efficiency, fuel metering, and enhanced engine performance. The system helps to ensure a consistent fuel-air mixture, smoother operations, and reduced fuel consumption. 
 
