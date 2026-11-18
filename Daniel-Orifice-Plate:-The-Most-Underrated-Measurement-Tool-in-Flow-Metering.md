@@ -48,7 +48,7 @@ Imagine a remote oil field with limited access to power and specialized technici
 
 ![alt](https://assets.sutori.com/user-uploads/image/2e35cbb1-264a-4326-9dde-9efbe0b97391/imgi_6_0_5zpApyRJhQg3eyZW.jpeg)
 
-**Common sectors using Daniel Orifice Plate Measurement:**
+**Common Sectors Using Daniel Orifice Plate Measurement:**
 
 • Oil and Gas Transmission Pipelines
 
